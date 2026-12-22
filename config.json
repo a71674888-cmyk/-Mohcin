@@ -1,0 +1,9 @@
+{
+  "telegram_token": "8699458242:AAFh_fbroDKeOC9tT56ECSeciJS4XtLJWDU",
+  "active_provider": "gemini",
+  "keys": {
+    "gemini": "AQ.Ab8RN6LCf1aQwY8Jv3KIMbtHN_ozshafd2WTLxb468Su0FJ_SA",
+    "openrouter": "",
+    "groq": ""
+  }
+}
